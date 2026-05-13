@@ -1,0 +1,8 @@
+{
+  "name": "Lumina Anatomy Explorer",
+  "description": "An interactive 3D anatomy explorer featuring real-time head tracking and layered anatomical systems.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
